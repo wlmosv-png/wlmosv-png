@@ -47,8 +47,8 @@ def hero(wide=True):
         w, h, nx, ny, ns = 620, 210, 40, 96, 44
     body = '<defs><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter></defs>'
     body += '<rect width="' + str(w) + '" height="' + str(h) + '" class="bg"/>'
-    body += '<g filter="url(#blur)"><ellipse cx="' + str(w*0.28) + '" cy="' + str(h*0.4) + '" rx="200" ry="120" class="ac" opacity=".25" class="glow"/>'
-    body += '<ellipse cx="' + str(w*0.8) + '" cy="' + str(h*0.55) + '" rx="220" ry="130" class="ac2" opacity=".2" class="glow"/></g>'
+    body += '<g filter="url(#blur)"><ellipse cx="' + str(w*0.28) + '" cy="' + str(h*0.4) + '" rx="200" ry="120" class="ac glow" opacity=".25"/>'
+    body += '<ellipse cx="' + str(w*0.8) + '" cy="' + str(h*0.55) + '" rx="220" ry="130" class="ac2 glow" opacity=".2"/></g>'
     body += '<rect x="0" y="' + str(h-6) + '" width="' + str(w) + '" height="6" class="ac" opacity=".18"/>'
     body += '<rect x="0" y="' + str(h-6) + '" width="140" height="6" class="ac" opacity=".8"><animateTransform attributeName="transform" type="translate" from="0 0" to="' + str(w-140) + ' 0" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"/></rect>'
     body += '<g class="in"><text x="' + str(nx) + '" y="' + str(ny) + '" font-size="' + str(ns) + '" font-weight="700" class="fg" letter-spacing="1">wlmosv</text>'
@@ -67,21 +67,21 @@ def card(idx, name, tag, desc, tech, wide=True):
         w, h = 900, 118
         body = '<rect width="' + str(w) + '" height="' + str(h) + '" rx="16" class="panel"/>'
         body += '<rect x="0" y="0" width="5" height="' + str(h) + '" rx="2.5" class="ac"/>'
-        body += '<text x="44" y="50" font-size="13" class="mut" class="m">' + idx + '</text>'
+        body += '<text x="44" y="50" font-size="13" class="mut m">' + idx + '</text>'
         body += '<text x="44" y="86" font-size="27" font-weight="700" class="fg">' + esc(name) + '</text>'
         body += '<text x="44" y="108" font-size="14" class="mut" font-style="italic">' + esc(tag) + '</text>'
         body += '<text x="330" y="62" font-size="14.5" class="fg" opacity=".85">' + esc(desc) + '</text>'
         body += '<rect x="330" y="78" width="24" height="3" rx="1.5" class="ac2" opacity=".6"/>'
-        body += '<text x="330" y="108" font-size="12" class="mut" class="m">' + esc(tech) + '</text>'
+        body += '<text x="330" y="108" font-size="12" class="mut m">' + esc(tech) + '</text>'
     else:
         w, h = 620, 176
         body = '<rect width="' + str(w) + '" height="' + str(h) + '" rx="16" class="panel"/>'
         body += '<rect x="0" y="0" width="5" height="' + str(h) + '" rx="2.5" class="ac"/>'
-        body += '<text x="44" y="52" font-size="13" class="mut" class="m">' + idx + '</text>'
+        body += '<text x="44" y="52" font-size="13" class="mut m">' + idx + '</text>'
         body += '<text x="44" y="82" font-size="25" font-weight="700" class="fg">' + esc(name) + '</text>'
         body += '<text x="44" y="102" font-size="14" class="mut" font-style="italic">' + esc(tag) + '</text>'
         body += '<text x="44" y="128" font-size="13.5" class="fg" opacity=".8">' + esc(desc) + '</text>'
-        body += '<text x="44" y="152" font-size="12" class="mut" class="m">' + esc(tech) + '</text>'
+        body += '<text x="44" y="152" font-size="12" class="mut m">' + esc(tech) + '</text>'
     body = '<g class="in">' + body + '</g>'
     return svg(w, h, body, name + ' — ' + tag)
 
