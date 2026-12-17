@@ -52,7 +52,7 @@ def hero(wide=True):
     body += '<rect x="0" y="' + str(h-6) + '" width="' + str(w) + '" height="6" class="ac" opacity=".18"/>'
     body += '<rect x="0" y="' + str(h-6) + '" width="140" height="6" class="ac" opacity=".8"><animateTransform attributeName="transform" type="translate" from="0 0" to="' + str(w-140) + ' 0" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"/></rect>'
     body += '<g class="in"><text x="' + str(nx) + '" y="' + str(ny) + '" font-size="' + str(ns) + '" font-weight="700" class="fg" letter-spacing="1">wlmosv</text>'
-    body += '<text x="' + str(nx) + '" y="' + str(ny+30) + '" font-size="16" class="mut">Android system-level tools &middot; root / Xposed / reverse</text>'
+    body += '<text x="' + str(nx) + '" y="' + str(ny+30) + '" font-size="16" class="mut">Android system-level tools · root / Xposed / reverse</text>'
     body += '<text x="' + str(nx) + '" y="' + str(ny+58) + '" font-size="15" class="ac" opacity=".9">在系统的缝隙里，造一点顺手的工具。</text></g>'
     return svg(w, h, body, 'wlmosv — Android system-level tools')
 
